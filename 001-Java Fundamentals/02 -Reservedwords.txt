@@ -1,0 +1,248 @@
+Reserved words
+________________
+
+  -> In java some words are reserved words , to  repricant some meaning or functionality Such type of words are called resserved words.
+
+
+  -> Total 53 reserved words
+
+
+       //  Keywords (50)
+       //  Reserved Literals (3)
+
+
+   -> Reserved Literals(3)
+
+
+          1)   true
+          2)   false
+          3)   null
+
+
+   ->  Keywords (50)
+
+
+         // unUsed keywords (2)    
+         // used keywords (48)
+
+
+         -> unused keywords (2)
+
+              1) const
+              2) goto
+
+          -> used keywords  (48)
+
+               if else ...
+
+
+
+___________________________________________________________________________________________
+
+
+Keywords for data types (8)
+
+   -> byte
+   -> short
+   -> int 
+   -> long
+   -> float
+   -> doule
+   -> boolean
+   -> char
+
+
+
+keywords for flow control (11)
+
+  -> if
+  -> else
+  -> switch
+  -> case
+  -> default
+  -> while
+  -> do 
+  -> for 
+  -> break
+  -> continue
+  -> return
+
+
+keywords for modifiers (11)
+
+ -> public 
+ -> private
+ -> protected
+ -> static
+ -> final
+ -> abstract
+ -> synchronied
+ -> native
+ -> strictfp  (1.3 v)
+ -> transient
+ -> volatile
+
+keywords for exception handling (6)
+
+ -> try
+ -> catch
+ -> finally
+ -> throw
+ -> throws
+ -> assert (1.4v debug purpose)
+
+
+class related keywords  (6)
+
+ -> class
+ -> interface
+ -> extends
+ -> implements
+ -> package
+ -> import
+
+
+Object related keywors  (4)
+
+ -> new
+ -> instanceof
+ -> super
+ -> this
+
+
+
+void return type keyword (1)
+
+ -> void
+ 
+  # in java return type is manditory we won't  return anything. we have to declare the method with void return type.
+
+  # but in c lang return type is optinal and the default return type is int.
+
+
+
+enum keyword (1)
+
+  -> enum (1.5v)
+
+  # we can use a enum to define a groypof name constants
+
+  # example
+
+    enum month {
+        JAN , FEB , MAR ...}
+
+      
+
+
+
+unused keywords(2)
+
+ -> goto         
+ -> const
+
+
+ #) usage of goto create a several prblms in old langaues and hence some people banned keyword in java.
+
+ #) use the final instead of const
+
+ #) goto and const are unused keywords and if you are trying to usewe will get compile time error
+
+
+
+reserved literls (3)
+
+
+  -> true
+  -> false
+  -> null
+
+
+  #) true and false are used for boolean data types
+  #) null default value for object reference
+
+
+
+
+
+Conclusion
+----------
+
+
+ -> all the 53 charctes only contains lowercase  alphabets 
+
+ -> in java we have only new keyword and there is no delete keywords because dispacthenes of  is the responsiplity of garbage collectors
+
+ -> the following all new keywords in java 
+
+      strictfp  -> 1.2v
+      assert  -> 1.4v
+      enum    -> 1.5v
+
+  -> stricfp but not strictFp
+  -> instanceof but not instanceOf
+  -> synchronized but not sunchronize
+  -> extends butnot extend
+  -> implements but not implement
+  -> import but not imports
+  -> const but not constant
+ ____________________________________________________________________________________________________________________
+
+
+
+
+ q1// which are the following list contains only java reserved words?
+
+      new,delete
+      goto,constant
+      break,continue,return,exit
+      final,finally,finalize
+      throw,throws, thrown,
+      notify, notifyAll
+      implements, extends, imports
+      sizeOf, instanceOf
+      byte, short, Int
+      None of the above
+
+
+
+ ans : None of the above
+
+
+ reserved wordss are - 14 in it find
+
+
+
+
+ q2//  which are the following are  java reserved words ?
+
+
+     public 
+     static
+     void
+     main
+     String
+     args
+
+
+
+ ans : find  length 3
+       
+
+
+    
+
+
+  
+
+
+  
+  
+
+
+
+
+
+
+  
+

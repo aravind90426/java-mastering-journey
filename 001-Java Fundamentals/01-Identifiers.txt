@@ -1,0 +1,136 @@
+Java Fundamentals
+_________________
+
+ Identifiers
+------------------
+
+   ->  Name in java program  is called as identifiers 
+   ->  which can be use for identificatiion purpoose.
+   -> it can be class name , method name , varible name or label name .
+
+
+__________________________________________________________________________________
+
+q1:// How many identifires are in the program
+
+   Class Test{
+ 
+	public static void main(String[] args){
+       		
+		int x=10;
+	}
+   }
+
+   
+
+ans:  5
+
+   
+   class name:   Test , String,
+   method name:   args
+   variable name: x ,args
+
+
+_______________________________________________________________________________________
+
+Rules for defining java identifiers
+-----------------------------------
+
+Rule: 1
+--------
+
+ -> allowed charcters in java identifiers are 
+
+         a to z , A to Z  , 0 to 9, _ , $ 
+
+  
+ ->if u are using other charcter u willget compile time error
+
+    Exmple:
+
+     i) Test_0   - valid
+     ii) Test#   - invalid
+
+Rule: 2
+--------
+
+  -> identifier can't start with digit 
+
+     exmaple :
+
+      i) Total123   - valid
+      ii) 123Total  - invalid
+
+Rule: 3
+--------
+
+  -> Java identifiers are case sentistive . offcouse java it self is a case sensitive prgm lang.
+
+      example :   - valid
+
+        int num = 10;
+        int Num = 10;
+
+ 
+Rule: 4
+--------
+
+ q2// in jave identifiers maximum how many charcters are allowed ?   32or 64 or ..
+
+
+  -> There is no limit for java identifiersbut its not recommended totake too lengthy identifiers.
+  
+
+Rule: 5
+--------
+
+  -> we cant use reserved name as identifiers.
+
+       example ;   
+
+           int if =10;    invalid
+
+
+Rule: 6
+ --------
+
+   q3//   is this valid or not ??
+
+           psvm(String[] args)
+           {
+
+                int String = 999;      | int Runnable = 999;
+                S.o.p(String);         | S.o.p(Runnale)
+
+
+     ans:   100 % valid
+
+
+
+    -> All prefined class name and interface name we can use as identifiers.
+
+    -> even through  q3// is valid . but it is not good prm practise . because it reduces readablity and create confusion
+
+
+___________________________________________________________________________________________
+
+
+
+q4// which are the followings are valid identifiers?
+
+
+123Total
+
+cas$h
+
+_$_%
+
+arav@123
+
+Integer
+
+Int
+
+int
+
+$a
